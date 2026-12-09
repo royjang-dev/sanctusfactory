@@ -1,0 +1,50 @@
+<?php
+if (!defined("_GNUBOARD_")) exit; // 개별 페이지 접근 불가
+
+if(G5_IS_MOBILE) {
+    include_once(G5_THEME_MSHOP_PATH.'/shop.head.php');
+    return;
+}
+
+include_once(G5_THEME_PATH.'/head.sub.php');
+include_once(G5_LIB_PATH.'/outlogin.lib.php');
+include_once(G5_LIB_PATH.'/poll.lib.php');
+include_once(G5_LIB_PATH.'/visit.lib.php');
+include_once(G5_LIB_PATH.'/connect.lib.php');
+include_once(G5_LIB_PATH.'/popular.lib.php');
+include_once(G5_LIB_PATH.'/latest.lib.php');
+
+set_cart_id(0);
+$tmp_cart_id = get_session('ss_cart_id');
+add_javascript('<script src="'.G5_JS_URL.'/jquery.bxslider.js"></script>', 0);
+
+$phpself=$_SERVER["PHP_SELF"];
+
+$on = " on";
+if( $phpself == '/index.php' )
+{
+	$on = "";
+}
+?>
+
+<div id="header_wrap">
+	<div class="pc_head_menu">
+		<h1 class="head_logo">
+			<a href="/"><img class="h_logo" src="/img/UAIM_logo.png" alt="u-aim"/><img class="b_logo" src="/img/UAIM_logo_2.png" alt="u-aim"/></a>
+		</h1>
+		<nav class="main_menu_wrap">
+			<?php include(G5_THEME_SHOP_PATH.'/main_menu_2.php'); ?>
+			<p class="menu_bg"></p>		
+		</nav>
+	</div><!---mob_head_menu--->
+	<div class="mob_head_menu hidden">
+		<div class="cont">
+			<h1 class="head_logo">
+				<a href="/"><img src="/img/header_logo.png" alt="u-aim"/></a>
+			</h1>
+			<nav class="main_menu_wrap">
+				<?php include(G5_THEME_SHOP_PATH.'/main_menu_2.php'); ?>		
+			</nav>
+		</div>
+	</div><!---mob_head_menu--->
+</div>

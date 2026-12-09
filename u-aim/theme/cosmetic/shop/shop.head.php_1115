@@ -1,0 +1,93 @@
+<?php
+if (!defined("_GNUBOARD_")) exit; // 개별 페이지 접근 불가
+
+if(G5_IS_MOBILE) {
+    include_once(G5_THEME_MSHOP_PATH.'/shop.head.php');
+    return;
+}
+
+include_once(G5_THEME_PATH.'/head.sub.php');
+include_once(G5_LIB_PATH.'/outlogin.lib.php');
+include_once(G5_LIB_PATH.'/poll.lib.php');
+include_once(G5_LIB_PATH.'/visit.lib.php');
+include_once(G5_LIB_PATH.'/connect.lib.php');
+include_once(G5_LIB_PATH.'/popular.lib.php');
+include_once(G5_LIB_PATH.'/latest.lib.php');
+
+set_cart_id(0);
+$tmp_cart_id = get_session('ss_cart_id');
+add_javascript('<script src="'.G5_JS_URL.'/jquery.bxslider.js"></script>', 0);
+
+$phpself=$_SERVER["PHP_SELF"];
+
+$on = " on";
+if( $phpself == '/index.php' )
+{
+	$on = "";
+}
+?>
+
+<div class="pc_header <?php echo $on;?> xs_hidden">
+    <div class="cont flexbox">
+        <h1>
+            <a href="/">
+                <img src="/img/header_logo.png" alt="Kenzies"/>
+            </a>
+        </h1>
+        <ul class="menu">
+            <li><a href="/about.php">LMS솔루션</a></li>
+            <li><a href="/suneung.php">수능시험</a></li>
+			<li><a href="/portfolio.php">Portfolio</a></li>
+            <li><a href="/solution.php">기업솔루션</a></li>
+            <li><a href="/contact.php">Contact</a></li>
+			<!--li><a href="/service.php">Service</a></li-->
+        </ul>
+        <ul class="language">
+            <li><a href="#" class="ko">한국</a></li>
+            <li><a href="#" class="jp">일본</a></li>
+            <li><a href="#" class="us">미국</a></li>
+        </ul>
+    </div>
+</div>
+
+<div class="mo_header xs_block">
+    <div class="flexbox">
+        <h1>
+            <a href="/">
+                <img src="/img/header_logo_m.png" alt="Kenzies"/>
+            </a>
+        </h1>
+        <div class="all_menu">
+            <div>
+                <div class="bar top"></div>
+                <div class="bar middle"></div>
+                <div class="bar bottom"></div>
+            </div>
+        </div>
+    </div>
+    <div class="gnb_menu">
+        <ul class="mob_menu">
+            <li><a href="/about.php">LMS솔루션</a></li>
+            <li><a href="/suneung.php">수능시험</a></li>
+			<li><a href="/portfolio.php">Portfolio</a></li>
+            <li><a href="/solution.php">기업솔루션</a></li>
+            <li><a href="/contact.php">Contact</a></li>
+        </ul>
+		<ul class="mob_lang">
+            <li><a href="#" class="ko">한국</a></li>
+            <li><a href="#" class="jp">일본</a></li>
+            <li><a href="#" class="us">미국</a></li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    $(function(){
+        // 모바일 전체 메뉴
+        $('.all_menu').click(function(){
+            $(this).toggleClass('on');
+            $('.gnb_menu').fadeToggle('fast');
+            $('html').toggleClass('scrollno')
+        })
+    })
+</script>

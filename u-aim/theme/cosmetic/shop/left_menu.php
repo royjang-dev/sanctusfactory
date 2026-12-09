@@ -1,0 +1,54 @@
+<!------family menu------>
+<?php if ($company=="professor"||$company=="Research Associate Professor"||$company=="members"||$company=="Visiting Students"||$company=="alumni"||$bo_table=="activity") { ?>
+<ul class="left_menu">
+	<li <?php if($company=="professor") { ?> class="left_on" <?php } ?>><a href="/family.php">Professor</a></li>
+	<li <?php if($company=="Research Associate Professor") { ?> class="left_on" <?php } ?>><a href="/family_01.php">Research Associate Professor</a></li>
+	<li <?php if($company=="members") { ?> class="left_on" <?php } ?>><a href="/family_02.php">Members</a></li>
+	<li <?php if($company=="Visiting Students") { ?> class="left_on" <?php } ?>><a href="/family_03.php">Visiting Students</a></li>
+	<li <?php if($company=="alumni") { ?> class="left_on" <?php } ?>><a href="/family_04.php">Alumni</a></li>
+	<li <?php if($bo_table=="activity") { ?> class="left_on" <?php } ?>><a href="/bbs/board.php?bo_table=activity">Activity</a></li>
+</ul>
+<?php } ?>
+
+<!------Research menu------>
+<?php if($company=="Research Areas" || $bo_table=="project"||$bo_table=="project_2"|| $bo_table=="demovideo"|| $company=="Related Links"|| $company=="Software"|| $company=="Research Areas") { ?>
+<ul class="left_menu">
+	<li <?php if($company=="Research Areas") { ?> class="left_on" <?php } ?>><a href="/research.php">Research Areas</a></li>
+	<li class="r_sub_menu <?php if( $bo_table=="project" ) { ?> left_on <?php } ?>"><a href="/bbs/board.php?bo_table=project">Projects</a>
+		<ul class="left_sub_menu">
+			<li <?php if($sca=="Current Projects") { ?> class="s_left_on" <?php } ?>><a href="/bbs/board.php?bo_table=project&sca=Current%20Projects">Current</a></li>
+			<li <?php if($sca=="Completed Projects") { ?> class="s_left_on" <?php } ?>><a href="/bbs/board.php?bo_table=project&sca=%20Completed%20Projects">Completed</a></li>
+		</ul>
+	</li>
+	<li <?php if($bo_table=="demovideo") { ?> class="left_on" <?php } ?>><a href="/bbs/board.php?bo_table=demovideo">Demo Videos</a></li>
+	<li <?php if($company=="Related Links") { ?> class="left_on" <?php } ?>><a href="/research_01.php">Related Links</a></li>
+	<li <?php if($company=="Software") { ?> class="left_on" <?php } ?>><a href="/research_02.php">Software</a></li>
+</ul>
+<?php } ?>
+
+<!------Publications menu------>
+<?php if($company=="International Conferences"||$company=="International Journals"||$company=="International Patents"||$company=="Domestic Journals"||$company=="Domestic Conferences"||$company=="Domestic Patents"||$company=="Book Chapters"||$company=="Softwares"||$bo_table=="papers") { ?>
+<ul class="left_menu">
+	<li class="r_sub_menu" ><a <?php if($company=="International Conferences" || $company=="Domestic Conferences") { ?> class="left_on" <?php } ?>href="/publications.php">Conferences</a>
+		<ul class="left_sub_menu">
+			<li <?php if($company=="International Conferences") { ?> class="s_left_on" <?php } ?>><a href="/publications.php">International</a></li>
+			<li <?php if($company=="Domestic Conferences") { ?> class="s_left_on" <?php } ?>><a href="/publications_04.php">Domestic</a></li>
+		</ul>
+	</li>
+	<li class="r_sub_menu"><a <?php if($company=="International Journals"||$company=="Domestic Journals") { ?> class="left_on" <?php } ?> href="/publications_01.php">Journals</a>
+		<ul class="left_sub_menu">
+			<li <?php if($company=="International Journals") { ?> class="s_left_on" <?php } ?>><a href="/publications_01.php">International</a></li>
+			<li <?php if($company=="Domestic Journals") { ?> class="s_left_on" <?php } ?>><a href="/publications_03.php">Domestic</a></li>
+		</ul>
+	</li>
+	<li class="r_sub_menu"><a <?php if($company=="International Patents"||$company=="Domestic Patents") { ?> class="left_on" <?php } ?> href="/publications_02.php">Patents</a>
+		<ul class="left_sub_menu">
+			<li <?php if($company=="International Patents") { ?> class="s_left_on" <?php } ?>><a href="/publications_02.php">International</a></li>
+			<li <?php if($company=="Domestic Patents") { ?> class="s_left_on" <?php } ?>><a href="/publications_05.php">Domestic</a></li>
+		</ul>
+	</li>
+	<li <?php if($company=="Book Chapters") { ?> class="left_on" <?php } ?>><a href="/publications_06.php">Book Chapters</a></li>
+	<li <?php if($company=="Softwares") { ?> class="left_on" <?php } ?>><a href="/publications_07.php">Softwares</a></li>
+	<!--li <?php if($bo_table=="papers") { ?> class="left_on" <?php } ?>><a href="/bbs/board.php?bo_table=papers">Papers</a></li-->
+</ul>
+<?php } ?>

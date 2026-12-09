@@ -1,0 +1,15 @@
+<?php
+include_once('./_common.php');
+
+$id		= $_REQUEST['id'];
+$val		= $_REQUEST['val'];
+
+$sql = " UPDATE g5_content_biopage_gallery SET `seq`=".$val." WHERE id=".$id;
+sql_query( $sql );
+
+$result = array();
+$result['status'] ='ok';
+$result['sql'] =$sql;
+
+echo json_encode( $result );
+?>

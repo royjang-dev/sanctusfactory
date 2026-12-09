@@ -1,0 +1,268 @@
+<div id="sub_page">
+	<div class="sub_bg">
+		<div>
+			<h2><?php echo $g5['title'] ?></h2>
+			<span><?php echo $g5['title'] ?> - <?php echo $g5['sub_title'] ?></span>
+		</div>
+	</div>
+	<div class="content">
+		<div class="sub_cont">
+			
+			<div class="float_box">
+				<div class="fl_left">
+					<?php include(G5_THEME_SHOP_PATH.'/left_menu.php'); ?>
+				</div>
+				<div class="fl_right">
+					<h2 class="sub_title"><?php echo $g5['sub_title'] ?></h2>	
+					<h3>Ph.D.</h3>
+					<div class="professor_info info box_bg">
+					<p>
+					Jin-Soo Seo (Ph.D. 2005): Kangnung National University, Professor.<br/>
+					Thesis: Robust Image Watermarking Based on Geometrically Invariant Regions.<br/><br/>
+					
+					Sang-Gyun Kim (Ph.D. 2008): Kyungpook University/Stanford Research Scientist.<br/>
+					Thesis: Underdetermined Blind Source Separation by Latent Component Estimation.<br/><br/>
+
+					Sun-Il Lee (Ph.D. 2008): Samsung Electronics.<br/>
+					Thesis: Robust Video Fingerprinting for Content-Based Video Identification.<br/><br/>
+
+					Min-Ho Jin (Ph.D. 2009):  Google (SF, USA).<br/>
+					Thesis: Quantum-inspired Hashing for Multimedia Identification.<br/><br/>
+
+					Dal-Won Jang (Ph.D. 2010): KETI.<br/>
+					Thesis: Distance Metric Lerning for Content Identification.<br/><br/>
+
+					Seok-Hwan Jo (Ph.D. 2011): SK Telecom T-Brain.<br/>
+					Thesis: Melody Extraction based on Dynamic Bayesian Network.<br/><br/>
+
+					Sung-Woong Kim (Ph.D. 2011): Kakao Brain.<br/>
+					Thesis: Task-specific Image Partitioning based on Discriminative Higher-Order Correlation Clustering.<br/><br/>
+
+					Sung-Rak Yun (Ph.D. 2012): Qualcomm.<br/>
+					Thesis: A Co-Classification Framework for Transfer Learning Using a Semi-Supervised Topic Model.<br/><br/>
+
+					Jinho Choi (Ph.D. 2015): Smart Ear CEO.<br/>
+					Thesis: Underdetermined High-Resolution DOA Estimation: A 2pth-Order Source-Signal/Noise Subspace Constrained Optimization.<br/><br/>
+
+					Sanghyuk Park (Ph.D.2018): Naver.<br/>
+					Thesis: Deep Spiral Convolutional Neural Network for Single Image Super-Resolution and Image Enhancement.<br/><br/>
+
+					Janghoon Cho (Ph.D.2018): Qualcomm AI.<br/>
+					Thesis: Summarizing Distribution: Submodular Probability Density Cover.<br/><br/>
+
+					Jongmin Kim (Ph.D. 2019): Kakao Brain.<br/>
+					Thesis: Learning with Edge-labeling Graph: Applications to Image Segmentation and Few-shot Learning.<br/><br/>
+
+					Donghoon Lee (Ph.D. 2019): Kakao Brain.<br/>
+					Thesis: Learning to Augment Influential Data.<br/><br/>
+
+					Hyunsin Park (Ph.D. 2019): Qualcomm.<br/>
+					Thesis: Learnable Gammatone Filterbank and Energy Normalized Gated Convolutional Network for Environmental Sound Classification.<br/><br/>
+
+					Seung-Jae Lee (Ph.D. 2020): ETRI.<br/>
+					Thesis: Study on Efficient Feature Extraction and Neural Architecture Engineering for Visual Search.<br/><br/>
+
+					Junyeong Kim (Ph.D. 2021): Chung-Ang University, Professor.<br/>
+					Thesis: Deep Learning Based Approaches for Multimodal Video Question Answering. 
+					</p>
+					</div>
+					
+					<h3>MS</h3>
+					<div class="professor_info info box_bg">
+					<p>
+					Won-Il Lee (MS 2001): Samsung Electronics.<br/>
+		Thesis: Tandemless Transcoding between AMR and EVRC speech coders.<br/><br/>
+
+		Seok-Hyun Yoon (MS 2002): Samsung Electronics.<br/>
+		Thesis: A Novel Speech Enhancement based on Speech/Noise-dominant Decision in Time-Frequency Domain.<br/><br/>
+
+		Jong-Wook Kim (MS 2002): Pantech.<br/>
+		Thesis: Subspace Speech Enhancement Based on Selective Projection Method and Psychoacoustic Model.<br/><br/>
+
+		Soo-Young Woo (MS 2003): Samsung Electronics.<br/>
+		Thesis: Robust Feature extraction using Lombard effect compensation filter.<br/><br/>
+
+		Gyu-Chul Jang (MS 2003): 21st Century Patent & Law Firm.<br/>
+		Thesis: Improvements in speaker adaptation with weighted training.<br/><br/>
+
+		Dal-Won Jang (MS 2003):  KETI.<br/>
+		Thesis: A Novel Transcoding Algorithm for G.729A and SMV Speech Codecs via Direct Parameter Transformation.<br/><br/>
+
+		Sun-Il Lee (MS 2003):  Samsung Electronics.<br/>
+		Thesis: Novel Tandemless Transcoding Algorithm for AMR and EVRC Speech Coders.<br/><br/>
+
+		Min-Ho Jin (MS 2004):  Google (SF, USA).<br/>
+		Thesis: An Out-of Vocabulary Rejection Technique usign Anti-phoneme Model and On-line Garbage Model in Hidden Markov Model.<br/><br/>
+
+		Seongho Seo (MS 2004): Pai Chai University Professor.<br/>
+		Thesis: A Transcoding Algorithm for G.723.1 and SMV Speech Coders via Direct Parameter Transformation.<br/><br/>
+
+		Jong-Kwan Lee (MS 2004): Republic of Korea Army.<br/>
+		Thesis: A De-noising Method using Teager Energy Operator and Wiener Filter for Speech Recognizer.<br/><br/>
+
+		Seung-Jae Lee (MS 2005) : ETRI.<br/>
+		Thesis: A Secure SVD-Based Watermarking Method for Image Content Authentication.<br/><br/>
+
+		Chang-Sun Park (MS 2005): Hyundai Heavy Industries Corporation.<br/>
+		Thesis: Single Channel Subband Blind Source Separation Using Temporal Dependency of Speech via Viterbi Algorithm.<br/><br/>
+
+		So-Young Park (MS 2006): Korea Electric Power Corporation.<br/>
+		Thesis: Analysis and Compensation of Korean Lombard Speech based on Phoneme Dependent Cepstral Characteristic and Pitch Information.<br/><br/>
+
+		Seok-Hwan Jo (MS 2006): SK Telecom T-Brain.<br/>
+		Thesis: Melody Extraction based on Dynamic Bayesian Network.<br/><br/>
+
+		Jun-Sung Kim (MS 2006): Patent Attorney.<br/>
+		Thesis: A Novel Crosstalk Cancellation for 3D Audio.<br/><br/>
+
+		Kyoung-Ran Mun (MS 2007): Samsung Electronics.<br/>
+		Thesis: The Database Construction Method Using Region-conserving Hashing Function for the High-speed Search of the Audio Fingerprinting System.<br/><br/>
+
+		Sung-Woong Kim (MS 2007): Kakao Brain.<br/>
+		Thesis: Task-specific Image Partitioning based on Discriminative Higher-Order Correlation Clustering.<br/><br/>
+
+		Jin-Ho Choi (MS 2008): Smart Ear CEO.<br/>
+		Thesis: Time Delay Estimation Based on Pitch Harmonics Weight and Wiener Gain for Robust Speaker Localization.<br/><br/>
+
+		Do-Hyun Lee (MS 2009): LG Electronics.<br/>
+		Thesis: Stereo Matching Based on Under- and Over-segmentation, and Occlusion Handling.<br/><br/>
+
+		Yoon-Seob Kim (MS 2009): Industrial Bank of Korea.<br/>
+		Thesis: Blockwised Active Source Number Estimation for Blind Source Separation.<br/><br/>
+
+		Jae-Wook Kim (MS 2010): Korea University/ Research Professor.<br/>
+		Thesis: HMM-Based Note Onset Detection of Natural Humming for Query by Humming Systems.<br/><br/>
+
+		Swastik Kayastha (MS 2010): Samsung Electronics.<br/>
+		Thesis: Confident Component Detectors for Face Detection.<br/><br/>
+
+		Youn-Sung Park (MS 2010): Samsung Electronics.<br/>
+		Thesis: Parametric Emotional Singing Voice Synthesis.<br/><br/>
+
+		Jong-Min Kim (MS 2010): Kakao Brain.<br/>
+		Thesis: Learning with Edge-labeling Graph: Applications to Image Segmentation and Few-shot Learning.<br/><br/>
+
+		Dong-Hoon Lee (MS 2010): Kakao Brain.<br/>
+		Thesis: Face Clustering via Penalized Ncut.<br/><br/>
+
+		Si-Hyun Joo (MS 2011): Hyundai Motors.<br/>
+		Thesis: Melody Extraction based on MMSE of Harmonic Coded Structure.<br/><br/>
+
+		Seung-Ryul Baek (MS 2011): UNIST Computer Science & Engineering Professor.<br/>
+		Thesis: Learning a discriminative histogram representation for histogram intersection kernel (HIK).<br/><br/>
+
+		Janghoon Cho (MS 2011): Qualcomm AI.<br/>
+		Thesis: Underdetermined convolutive blind source separation based on a three-stage approach.<br/><br/>
+
+		Tae-Sup Kim (MS 2011): SNU Dept. Data Science Professor.<br/>
+		Thesis: Music analysis via a nonparametric baysian model: discovering latent musical hierarchical structure based on musical components and sub genres.<br/><br/>
+
+		Jun-young Chung (MS 2012): Deepmind.<br/>
+		Thesis: Sparsity sharing Embedding for Face Verification.<br/><br/>
+
+		Sang-Hun Park (MS 2012)<br/>
+		Thesis: Melody Extraction using Melody Pitch/Non-melody Pitch Classification.<br/><br/>
+
+		Ju-Wan Lee (MS 2012): LG Electronics.<br/>
+		Thesis: Generative Model for Music Similarity.<br/><br/>
+
+		Young-Joo Seo (MS 2013): EPFL.<br/>
+		Thesis: Occlusion boundary detection and Figure/ground assignment based on  correlation clustering algorithm in a single image.<br/><br/>
+
+		Young-Ook Song (MS 2013): Hynix.<br/>
+		Thesis: Joint estimation of Pose and Facial Landmark using boosted parallel random ferns.<br/><br/>
+
+		Jaesik Yoon (MS 2014): SAP.<br/>
+		Thesis: A tree-structured discriminative dictionary learning for classification.<br/><br/>
+
+		Jungkyu Kang (MS 2014): ETRI.  <br/>
+		Thesis: Mutual Incoherence Discriminative dictionary learning for Non-negative sparse representation in classification.<br/><br/>
+
+		Hoyong Jang (MS 2014): Samsung Electronics.<br/>
+		Thesis: Large margin and dropout learning of sum-product networks.<br/><br/>
+
+		Yu-Na Seo (MS 2014): LG Electronics.  <br/>
+		Thesis: Salient object detection using bipartite dictionary. <br/><br/>
+
+		Yongcheon Na (MS 2015): Hyundai Motor.<br/>
+		Thesis: Maximum Margin Learning with sub-SPNs for Cell Classification.<br/><br/>
+
+		Tae-Ho Kim (MS 2015):  Nota Incorporated CEO.<br/>
+		Thesis: Automatic Speech Recognition using Semi-Markov Model and Deep Neural Network. <br/><br/>
+
+		Changhoon Lee (MS 2015): Professional Diving Instructor.<br/>
+		Thesis: Segment-wise Online Learning based on Greedy Algorithm For Real-time Multi-target Tracking. <br/><br/>
+
+		Mingoo Song (MS 2016): KAIST KI.<br/>
+		Thesis: Multimodal Representation: Kneser-Ney Smoothing/Skip-gram based Neural Language Model.<br/><br/>
+
+		Sunghun Kang (MS 2016): Ph.D Candidate.<br/>
+		Thesis: A Study on Audiovisual Deep Features for Video Categorization.<br/><br/>
+
+		Junyeong Kim (MS 2017):  Chung-Ang University, Professor.<br/>
+		Thesis: Partial Person Re-identification with Convolutional Neural Network and Attention model.<br/><br/>
+
+		Hyeongwoo Park (MS 2017): Qualcomm AI.<br/>
+		Thesis: Super-resolution using texture guidance deep neural network.<br/><br/>
+
+		Sanghyuk Lee (MS 2017): PUBG Corp.<br/>
+		Thesis: Classification of Neurological Diseases by Single Nucleotide Polymorphism using Position-wise Histogram Comparison and Deep Neural Network.<br/><br/>
+
+		Ohchul Kwon (MS2018)<br/>
+		Thesis: Deep Bi-Directional LSTM Attention via Multi Order Difference Feature for Action recognition.<br/><br/>
+
+		Pan Fei (MS2018): Ph.D candidate of Robotics and Computer Vision lab.<br/>
+		Thesis: Deep Recursive Segmentation Networks.<br/><br/>
+
+		Minsu Kim (MS2018): NCsoft.<br/>
+		Thesis: Where is your Player : Deep Pixel-wise visual localization on Baseball Game Data via text-phrase.<br/><br/>
+
+		Hyojung Han (MS2018): Samsung Electronics/ University of Maryland, College Park.<br/>
+		Thesis: Associative Scene Semantic Segmentation.<br/><br/>
+
+		Hyunwoo Nam (MS2018): Samsung Electronics. Thesis: Network Fusion based Video Summarization using Visual-semantic Features.<br/><br/>
+
+		Kangmin Bae (MS2019): ETRI. Thesis: ImaGAN: unsupervised training of conditional joint CycleGAN for transferring style with core structures in content preserved.<br/><br/>
+
+		Jaewon Lee (MS2019): SAIT.<br/>
+		Thesis: Active learning using blending query strategy with multi-armed bandit on imbalanced data classification.<br/>
+
+		Minuk Ma (MS2020): Lunit.<br/>
+		Thesis:  Moment Proposal Network for Multi-modal Video Question Answering.<br/><br/>
+
+		Minjeong Ju (MS2020): SK T-Brain.<br/>
+		Thesis:  GAPNet: Generic-Attribute-Pose Network for Fine-Grained  Visual Categorization using Multi-Attribute Attention Module.<br/><br/>
+
+		Hyunjun Jang (MS2020): Lunit.<br/>
+		Thesis:  RankNet for Accurate Object Detection with Ranking Bounding Boxes.<br/><br/>
+
+		Hobin Ryu (MS2021): Naver<br/>
+		Thesis: Semantic Grouping Network for Video Captioning<br/><br/>
+
+		Nguyen Van Cao (MS2020): VNPT.<br/>
+		Thesis:  Scene Graph Generation with Attended Predicate Prediction.<br/><br/>
+
+		Sunjae Yoon (MS2021): Ph.D<br/>
+		Thesis: Video Language Alignment Network for Video Moment Retrieval<br/><br/>
+
+		DaHuyn Kim (MS2022):<br/>
+		Thesis: Deep Learning Based Approach for Video Corpus Moment Retrieval and Video Grounded Dialogue<br/><br/>
+
+		Kookhoi Kim (MS2022):<br/>
+		Thesis: Deep Learning based approaches for 3D Object Detection and Instance Segmentation on Point Clouds<br/><br/>
+
+		JI Woo Hong (MS2022): Ph.D<br/>
+		Thesis: Temporal Procrustes Alignment Framework for 3D Human Pose and Shape Estimation from Video
+					</div>
+					<h3>Research Professor</h3>
+					<div class="professor_info info box_bg">
+					Yong-Kyu Park (Research Professor, Jan. 1, 2002 – Jun. 30, 2003):  MAN2MACHINE.<br/>
+
+		Sun-Hee Kim (Research Professor, 2004.9.1~2005.08.31):  SNU, Professor, French Education Dept.
+					</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
